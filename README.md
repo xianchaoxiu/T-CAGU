@@ -5,3 +5,6 @@ The code in this toolbox implements "Adaptive Multi-Order Graph Regularized NMF 
 
 ### Testing
 Directly run main.py for reproduction.
+
+### Acknowledgement
+Please contact L. Liu for more details.
